@@ -40,6 +40,7 @@
 - [`dorabella_and_beale/`](dorabella_and_beale/) — C-accelerated simulated annealing quadgram solver (`src/dorabella_solver.c`) and 1M-permutation Gillogly engine (`src/beale_mc.c`), Python audit drivers (`src/dorabella.py`, `src/beale.py`, `src/run_all.py`), canonical cipher transcriptions (`data/dorabella.json`, `data/beale.json`), Gutenberg 60-text fetcher (`src/fetch_data.py`), `results.json`, `REPORT.md`, and `tests/test_ciphers.py` (`6` tests).
 - [`REFEREE.md`](REFEREE.md) — Independent blind `CLEAN_ROOM` adversarial audit report.
 - [`MANIFEST.sha256`](MANIFEST.sha256) — Cryptographic SHA-256 manifest of all released files.
+- [`cipher_bench_v4/`](cipher_bench_v4/README.md) - Multi-model CIPHER-BENCH v4.0 evaluation (`30` models; P0 audit remediation applied: Pillar 3 renormalization removed, pulling `Claude Sonnet 5` from `#1` to unranked, and `6` Pillar 3 parse errors on `GPT-6.2/6.3 Astra` separated from explicit refusals).
 
 ---
 
