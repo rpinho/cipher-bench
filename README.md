@@ -1,3 +1,5 @@
+![rpinho/cipher-bench: 2.16-Billion-Check Forensic Cipher Benchmark](assets/social_preview.png)
+
 # Unsolved Historical Ciphers — 2.16-Billion-Check Forensic Audit (2026)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25261991.svg)](https://doi.org/10.5281/zenodo.25261991)
